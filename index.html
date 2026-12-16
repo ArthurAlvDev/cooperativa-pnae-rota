@@ -21,6 +21,8 @@
   <meta property="og:title" content="Cooperativa PNAE Rota — Planejador Offline de Entregas" />
   <meta property="og:description" content="Planejador offline de entregas da agricultura familiar para escolas (PNAE) com zero desperdício." />
   <meta property="og:url" content="https://cooperativa.olacdev.com/" />
+  <link rel="stylesheet" href="olac-apoio.css">
+  <script defer src="olac-apoio.js"></script>
 </head>
 <body>
   <main>
@@ -30,12 +32,13 @@
       <button id="run" type="button">Simular Roteiro de Entregas</button>
     </section>
     <section id="out" aria-live="polite"></section>
+      <div data-olac-apoio-leve></div>
       <section class="card" aria-labelledby="institucional-title">
       <h2 id="institucional-title">Uso Institucional e Demonstração</h2>
       <p>Aplicação gratuita e offline-first voltada a cooperativas da agricultura familiar, secretarias de educação e nutricionistas do PNAE. Disponível para demonstração e adoção institucional via olacdev.com.</p>
     </section>
   </main>
-  <footer>Made by <a href="https://olacdev.com/" target="_blank" rel="noopener noreferrer">OlacDev</a><br>Mais do OlacDev: <a href="https://ortofluent.com/?utm_source=cooperativa.olacdev.com&amp;utm_medium=rodape" rel="noopener">OrtoFluent</a> · <a href="https://podcastarchive.olacdev.com/?utm_source=cooperativa.olacdev.com&amp;utm_medium=rodape" rel="noopener">Podcast Archive</a> · <a href="https://gamehub.olacdev.com/hub/?utm_source=cooperativa.olacdev.com&amp;utm_medium=rodape" rel="noopener">Game Hub</a> · <a href="https://cognireflex.olacdev.com/?utm_source=cooperativa.olacdev.com&amp;utm_medium=rodape" rel="noopener">Cognireflex</a><br><small class="versao-site">V 1.001.002</small></footer>
+  <footer>Made by <a href="https://olacdev.com/" target="_blank" rel="noopener noreferrer">OlacDev</a><br>Mais do OlacDev: <a href="https://ortofluent.com/?utm_source=cooperativa.olacdev.com&amp;utm_medium=rodape" rel="noopener">OrtoFluent</a> · <a href="https://podcastarchive.olacdev.com/?utm_source=cooperativa.olacdev.com&amp;utm_medium=rodape" rel="noopener">Podcast Archive</a> · <a href="https://gamehub.olacdev.com/hub/?utm_source=cooperativa.olacdev.com&amp;utm_medium=rodape" rel="noopener">Game Hub</a> · <a href="https://cognireflex.olacdev.com/?utm_source=cooperativa.olacdev.com&amp;utm_medium=rodape" rel="noopener">Cognireflex</a><br><small class="versao-site">V 1.002.001</small></footer>
   <script type="module">
     import { matchPnaeDeliveries } from './app.js';
     const sampleLots = [
